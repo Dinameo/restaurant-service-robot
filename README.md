@@ -79,15 +79,15 @@ Bạn có thể chèn các hình ảnh minh họa sau vào phần này để là
 
 ### Giao diện chính
 
-![Giao diện chính của robot phục vụ](images\gui.png)
+![Giao diện chính của robot phục vụ](images/gui.png)
 
 ### Mô phỏng điều hướng
 
-![Mô phỏng robot di chuyển và tránh vật cản](images\obstacle.png)
+![Mô phỏng robot di chuyển và tránh vật cản](images/obstacle.png)
 
 ### Mô phỏng phục vụ bàn
 
-![Robot phục vụ di chuyển đến bàn](images\service.png)
+![Robot phục vụ di chuyển đến bàn](images/service.png)
 
 > Bạn có thể tạo thư mục docs và chèn các file ảnh tương ứng vào đó để hiển thị trên GitHub hoặc README.
 
