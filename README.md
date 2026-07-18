@@ -27,6 +27,8 @@ Khi chạy chương trình, mỗi robot có thể:
 4. Thực hiện hành trình theo chuỗi waypoint do người dùng thiết lập trong giao diện.
 5. Quay về vị trí gốc hoặc vị trí đỗ sau khi hoàn thành nhiệm vụ.
 
+Ngoài ra, hệ thống còn hỗ trợ chế độ Auto Mode, trong đó chương trình tự động sinh ra các yêu cầu phục vụ từ các bàn ngẫu nhiên và điều phối robot để thực hiện nhiệm vụ một cách liên tục.
+
 ## Các thuật toán được tích hợp
 
 - A* cho việc tìm đường đi toàn cục.
@@ -37,6 +39,7 @@ Khi chạy chương trình, mỗi robot có thể:
 
 - Mô phỏng hai robot phục vụ hoạt động đồng thời trong cùng một môi trường.
 - Hỗ trợ hàng đợi yêu cầu phục vụ từ các bàn khác nhau.
+- Hỗ trợ chế độ Auto Mode để tự động tạo yêu cầu bàn và điều phối robot phục vụ.
 - Cho phép tạo và chạy chuỗi waypoint trong giao diện để điều khiển robot theo lộ trình tùy chỉnh.
 - Mô phỏng cảm biến LiDAR để phát hiện vật cản gần robot.
 - Cho phép thay đổi chế độ điều hướng giữa DWA, A* và Hybrid.
@@ -75,8 +78,6 @@ python main.py
 
 ## Giao diện và demo
 
-Bạn có thể chèn các hình ảnh minh họa sau vào phần này để làm nổi bật giao diện và quá trình mô phỏng:
-
 ### Giao diện chính
 
 ![Giao diện chính của robot phục vụ](images/gui.png)
@@ -85,11 +86,15 @@ Bạn có thể chèn các hình ảnh minh họa sau vào phần này để là
 
 ![Mô phỏng robot di chuyển và tránh vật cản](images/obstacle.png)
 
-### Mô phỏng phục vụ bàn
+### Mô phỏng phục vụ bàn chế độ automode
 
 ![Robot phục vụ di chuyển đến bàn](images/service.png)
 
-> Bạn có thể tạo thư mục docs và chèn các file ảnh tương ứng vào đó để hiển thị trên GitHub hoặc README.
+### Chế độ chạy waypoints
+
+![Robot phục vụ di chuyển các waypoint](images/waypoints.png)
+
+
 
 ## Ý nghĩa của dự án
 
